@@ -1,0 +1,262 @@
+* {
+ margin: 0%;
+ padding: 0%;
+ box-sizing: border-box;
+ font-family: Arial, Helvetica, sans-serif;
+color: white;
+}
+html,body {
+ width: 100%;
+ height: 100%;
+ background: #000;
+}
+
+.main{
+    background-image: url("/asset/image/the_netflix_login_background__canada__2024___by_logofeveryt_dh0w8qv-pre.jpg");
+    height: 60vh;
+    background-position: center center;
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: max(1200px,100vw);
+
+}
+.box{ 
+    opacity: 0.74;
+    background-color: #000;
+    width: 100%;
+    height: 60vh;
+    position: absolute;
+    top: 0;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 80vw;
+    margin: auto;
+    height: 60px;
+}
+nav img{
+    color: red;
+    width: 150px;
+    position: relative;
+    z-index: 10;
+}
+nav button{
+    position: relative;
+    z-index: 10;;
+}
+.hero{
+    height: calc(100% - 60px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    z-index: 11;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#big{
+    font-size: 25px;
+}
+#small{
+    font-size: 20px;
+    
+}
+.seperation{
+    height: 7px;
+    background: rgb(91, 90, 90);
+    margin: 32px;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.btnred{
+    background: red;
+    color: white;
+    height: 35px;
+}
+.btnred-{
+    background: red;
+    color: white;
+    width: 120px;
+    height: 50px;
+    padding: 3px,24px;
+    font-size: 18px;
+}
+button{
+    height: 29px;
+    width: 80px;
+    background: white;
+    border-radius: 10px;
+    
+}
+input{
+    height: 30px;
+    width: 300px;
+    color: white;
+    padding: 25px 70px 20px 5px;
+    background-color: rgba(23, 23, 23, 0.2);
+    border: .5px solid white;
+    border: 0.1px solid rgba(255, 255, 255, 0.354);
+
+
+}
+login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+.language{
+    background: rgb(25, 25, 25,0.2);
+    color: white;
+    border: 0.1px solid rgba(255, 255, 255, 0.354);
+}
+.first{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    max-width: 50vw;
+    margin: auto;
+    color: white;
+    position: relative;
+    flex-direction: row;
+
+}
+section{
+    height: 400px;
+}
+.secimg img{
+    width: 25vw;
+    position: relative;
+    left: 350px;
+    z-index: 10;
+}
+.first video{
+    position: relative;
+   
+    right: 60px; 
+    width: 400px; 
+    height: 300px;
+    /* left: px; */
+}
+.content{
+    width: 300px;
+    height: 100px;
+    padding: 20px,20px,20px,20px;
+    display: flex;
+    flex-direction: column;
+    left: 200px;
+    position: relative;
+}
+.fline{
+    font-size: 30px;
+    width: 400px;
+    height: 100px;
+}
+.sline{
+    font-size: 20px;
+    width: 400px;
+    height: 100px;
+
+}
+#sesection{
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.second{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.content2{
+
+    width: 550px;
+    height: 200px;
+    color: white;
+    position: relative;
+
+}
+.se2img{
+    border: 2px solid wheat;
+    position: relative;
+    
+}
+.img2{
+    width: 500px;
+    height: 350px;
+    position: relative;
+
+
+}
+/* .vid2{
+    position: relative;
+    right: 260px;
+    width: 500px;
+    height: 200px;
+    bottom: 80px;
+} */
+
+
+.faq{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+
+}
+
+.faqbox{
+    padding: 25px;
+    background: rgba(128, 128, 128, 0.325);
+    width: 60vw;
+    display: flex;
+    justify-content: space-between;
+    margin:auto;
+    border-radius: 20px;
+    margin-top: 10px;
+    font-size: 24px;
+}
+.faqbox:hover{
+    background: #94949483;
+    transition: all 1s ease-out;
+
+}
+/* 
+.section h1{
+    font-size: 70px;
+} */
+
+.faq h1{
+    font-size: 48px;
+}
+footer{
+    color: white;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: aliceblue;
+    max-width: 60vw;
+    margin: auto;
+    font-size: 15px;
+}
+.footer.item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    
+
+}
+a{
+    color: rgb(179, 176, 176);
+}
